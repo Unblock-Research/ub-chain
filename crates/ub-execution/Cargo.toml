@@ -1,0 +1,12 @@
+[package]
+name = "ub-execution"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+thiserror = { workspace = true }
+ub-types = { path = "../ub-types" }
+ub-store = { path = "../ub-store" }

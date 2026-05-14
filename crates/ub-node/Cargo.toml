@@ -1,0 +1,24 @@
+[package]
+name = "ub-node"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ub-node"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { workspace = true }
+clap = { workspace = true }
+serde = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+hex = { workspace = true }
+ub-types = { path = "../ub-types" }
+ub-crypto = { path = "../ub-crypto" }
+ub-store = { path = "../ub-store" }
+ub-network = { path = "../ub-network" }
+ub-consensus = { path = "../ub-consensus" }
+ub-execution = { path = "../ub-execution" }
+ub-rpc = { path = "../ub-rpc" }

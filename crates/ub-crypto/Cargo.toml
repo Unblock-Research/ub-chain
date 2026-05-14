@@ -1,0 +1,13 @@
+[package]
+name = "ub-crypto"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ed25519-dalek = { workspace = true }
+blake3 = { workspace = true }
+serde_json = { workspace = true }
+rand = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+ub-types = { path = "../ub-types" }
